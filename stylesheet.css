@@ -45,7 +45,7 @@ header {
      padding: 1rem; 
 }
 
-#logo h1 {
+#logo h2 {
     font-size: 2.5rem;
     text-align: center;
     color: var(--white);
@@ -57,8 +57,8 @@ header {
     position: static;
     width: static;
     width: 100%;
-    max-width: 300px;
-    justify-self: end;
+    max-width: none;
+    justify-self: stretch;
 
     background-color: #FFFFFF; 
     border: 2px solid #a0b4c3; 
@@ -75,7 +75,7 @@ header {
 /*calendar image sizing*/
 #calendar-link img { 
     width: 100%; 
-    max-width: 180px; 
+    max-width: 260px; 
     height: auto;
      margin: 0 auto; 
      border-radius: 4px; 
@@ -193,7 +193,6 @@ h2 {
     padding: 12px;
 }
 /*carousel heading*/
-#carousel-right h2,
 #carousel-left h2 {
     color: var(--brand);
     text-align: center;
@@ -416,7 +415,7 @@ fieldset legend {
 /*homepage desktop layout */
 main {
     display: grid;
-    grid-template-columns: minmax(0, 1.7fr) minmax(260px, 0.8fr);
+    grid-template-columns: minmax(0, 2.2fr) minmax(260px, 0.8fr);
     grid-template-areas: 
         "heading heading"
         "ptsa calendar"
@@ -434,7 +433,7 @@ main > h1 {
     position: relative;
     text-align: left;
     font-family: Georgia, 'Times New Roman', Times, serif;
-    font-size: clamp(2.4rem, 5vs, 4.4rem);
+    font-size: clamp(2.4rem, 5vw, 4.4rem);
     font-weight: 500;
     line-height: 1.05;
     letter-spacing: -0.035em;
@@ -520,19 +519,26 @@ main > h1::after {
 #carousel-right {
     background-color: var(--ink);
     color: var(--paper);
-    padding: 35px;
-    border-top: 5px solid var(--brand);
+    padding: 30px;
+    border-top: 6px solid var(--brand);
 }
 
+/*PTSA heading*/
 #carousel-right h2 {
     color: var(--gold);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.8rem;
+    font-weight: 500;
+    letter-spacing: 3px;
     text-align: left;
+    text-transform: uppercase;
     max-width: none;
     border-bottom: 1px solid var(--gold);
     padding: 0 0 15px;
-    margin-bottom: 25px;
+    margin: 0 0 25px;
 }
 
+/*PTSA text */
 #carousel-right p {
     color: var(--paper);
 }
@@ -561,11 +567,6 @@ main {
     column-gap: 40px;
     row-gap: 45px;
 }
-
-
-
-
-
 
 
 
