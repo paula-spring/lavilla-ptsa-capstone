@@ -130,34 +130,47 @@ button:focus-visible {
     outline: 3px solid black;
     outline-offset: 3px;
 }
-
-main {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    max-width: 1200px;
-    margin: 0 auto;
-    gap: 20px;
+#carousel-right {
+    grid-column: 1;
 }
 
+#calendar-link {
+    grid-column: 2;
+    position: static;
+    width: 100%;
+    max-width: 320px;
+    justify-self: end;
+}
 
-/* 600px and wider */
-@media (min-width: 600px) {
+#carousel-left {
+    grid-column: 1 / -1;
+}
 
-    header {
-        flex-direction: row;
-        flex-wrap: wrap;
-    }
+/* tablet and mobile layout */
+@media (max-width: 899px) {
 
     main {
-        flex-direction: column;
+        grid-template-columns: 1fr;
+    
+
+        grid-template-areas:
+            "heading"
+            "ptsa"
+            "calendar"
+            "arts";
+
+            padding: 24px;
+        
+    }
+
+    main > h1 {
+        text-align: center;
     }
 
     #calendar-link {
-       
-        top: 300px;
-        right: 1rem;
+        justify-self: center;
     }
+
 }
 
 /* Carousel headings */
@@ -384,12 +397,46 @@ fieldset legend {
     margin: 0;
 }
 
+/*homepage desktop layout */
+main {
+    display: grid;
+    grid-template-columns: minmax(0, 1.7fr) minmax(260px, 0.8fr);
+    grid-template-areas: 
+        "heading heading"
+        "ptsa calendar"
+        "arts arts";
 
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 40px;
+    align-items: start;
+}
 
+/*main heading */
+main > h1 {
+    grid-area: heading;
+    text-align-last: left;
+    margin-top: 0;
+}
 
+/*PTSA carousel */
+#carousel-right {
+    grid-area: ptsa;
+}
 
+/*calendar*/
+#calendar-link {
+    grid-area: calendar;
+    position: static;
+    width: 100%;
+    max-width: 300px;
+    justify-self: end;
+}
 
-
+/*arts carousel*/
+#carousel-left {
+    grid-area: arts;
+}
 
 
 
