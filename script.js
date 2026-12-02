@@ -24,21 +24,40 @@ const carousels = document.querySelectorAll(
 
 carousels.forEach(function (carousel) {
     const items = carousel.querySelectorAll("li");
+    const previousButton = carousel.querySelector(".previous");
+    const nextButton = carousel.querySelector(".next");
     let currentIndex = 0;
+
+    //Next arrow
+    if (nextButton) {
+        nextButton.addEventListener("click", function () {
+            showSlide(currentIndex +1);
+
+        });
+    }
 
     if (items.length === 0) {
         return;
     }
 
-    items[currentIndex].classList.add("active");
-
-    // Change to the next image every 4 seconds
-    setInterval(function () {
+    function showSlide(index) {
         items[currentIndex].classList.remove("active");
 
-        currentIndex = (currentIndex + 1) % items.length;
-
-        items[currentIndex].classList.add("active");
-    }, 4000);
+        currentIndex = (index + items.length) %
+    items.length;
+    
+    items[currentIndex].classList.add("active");
+    }
+    //Previous arrow
+    if (previousButton) {
+        previousButton.addEventListener("click", function (){
+        showSlide(currentIndex - 1);
 });
+    //Automatic slide change every 4 seconds
+    setInterval(function () {
+        showSlide(currentIndex + 1);
 
+}, 4000);
+};
+}
+)

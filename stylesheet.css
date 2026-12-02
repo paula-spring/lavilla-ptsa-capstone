@@ -473,8 +473,29 @@ main > h1 {
     padding: 0 8px;
     z-index: 2;
 }
+/*Arts carousel navigation arrows*/
+#carousel-left .carousel-controls button {
+    background: rgba(255,255,255, 0.85);
+    border:none;
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    font-size: 36px;
+    font-weight: bold;
+    color: #B52D33;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease, background 0.2s ease;
+}
 
-
+#carousel-left .carousel-controls button:hover {
+    background: white;
+    transform: scale(1.12);
+}
 
 
 
