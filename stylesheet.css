@@ -53,11 +53,13 @@ header {
 }
 /* Calendar panel */ 
 #calendar-link { 
-    position: absolute;
-    right: 8rem;
-    top: 110px;
-    z-index: 10;
-    width: 180px;
+    grid-area: calendar;
+    position: static;
+    width: static;
+    width: 100%;
+    max-width: 300px;
+    justify-self: end;
+
     background-color: #FFFFFF; 
     border: 2px solid #a0b4c3; 
     border-radius: 8px; 
@@ -130,9 +132,6 @@ button:focus-visible {
     outline: 3px solid black;
     outline-offset: 3px;
 }
-#carousel-right {
-    grid-column: 1;
-}
 
 #calendar-link {
     grid-column: 2;
@@ -161,10 +160,6 @@ button:focus-visible {
 
             padding: 24px;
         
-    }
-
-    main > h1 {
-        text-align: center;
     }
 
     #calendar-link {
@@ -208,7 +203,15 @@ h2 {
 
 #carousel-right,
 #carousel-left {
-    padding: 20px;
+    padding: 20px 25px;
+}
+
+/*Arts program featured layout*/
+#carousel-left li.active {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 30px;
+    align-items: center;
 }
 /* Carousel layout */
 #carousel-right ul,
@@ -417,8 +420,11 @@ main {
 /*main heading */
 main > h1 {
     grid-area: heading;
-    text-align-last: center;
+    text-align: center;
+    font-size: 2.5rem;
+    line-height: 1.2;
     margin: 0 0 20px;
+    color: #B52D33;
 }
 
 /*PTSA carousel */
