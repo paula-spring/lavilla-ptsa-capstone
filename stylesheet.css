@@ -1,9 +1,12 @@
 
 /*color system */
 :root {
-  --brand: hsl(358 63% 43%);/*#B52D33*/
-  --ink:   #000000; 
-  --paper: hsl(206 73% 96%); /*#EDF6FC*/
+     --brand: #8F2635;
+    --ink: #242326;
+    --paper: #F5F1E8;
+    --blue: #B8D8EA;
+    --gold: #C5A46D;
+    --white: #FFFFFF;
 }
 
 /*basic reset*/
@@ -19,9 +22,6 @@ body {
     line-height: 1.6;
     color: var(--ink);
     background-color: var(--paper);
-    border-right: 22px solid red;
-    border-left: 22px solid red;
-    border-bottom: 22px solid red;
 }
 
 /* Header layout */
@@ -31,8 +31,8 @@ header {
     flex-direction: row;
     align-items: center;
     flex-wrap: wrap;
-    background-color: #B8D8EA;
-    padding: 1.5rem;
+    background-color: var(--ink);
+    padding: 1.5rem 2.5rem;
     border-bottom: 5px solid var(--brand);
 }
 /* Logo panel */ 
@@ -41,14 +41,14 @@ header {
     display: flex;
      align-items: center; 
      justify-content: center;
-     background-color: #B8D8EA; 
+     background-color: transparent; 
      padding: 1rem; 
 }
 
 #logo h1 {
     font-size: 2.5rem;
     text-align: center;
-    color: #333333;
+    color: var(--white);
     margin: 0;
 }
 /* Calendar panel */ 
@@ -105,21 +105,23 @@ nav ul {
 
 
 nav a {
-   color: var(--ink);
+    color: var(--white);
     margin: 3px;
-    background-color: var(--brand);
-    color: #FFFFFF;
+    background-color: transparent;
     text-decoration: none;
-    padding: 6px 12px;
-    border-radius: 12px;
+    padding: 8px 14px;
+    border-radius: 0;
     display: inline-block;
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    transition: color 0.2s ease;
 }
 
 
 nav a:hover {
-    color: #000000;
-    background-color: #EDD899;
-    text-decoration: underline;
+    color: var(--gold);
+    background-color: transparent;
+    text-decoration: none;
     
 }
 
