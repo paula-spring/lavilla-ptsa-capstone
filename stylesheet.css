@@ -431,11 +431,28 @@ main {
 /*main heading */
 main > h1 {
     grid-area: heading;
-    text-align: center;
-    font-size: 2.5rem;
-    line-height: 1.2;
-    margin: 0 0 20px;
-    color: #B52D33;
+    position: relative;
+    text-align: left;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: clamp(2.4rem, 5vs, 4.4rem);
+    font-weight: 500;
+    line-height: 1.05;
+    letter-spacing: -0.035em;
+    max-width: 900px;
+    margin: 0 0 30px;
+    padding-bottom: 22px;
+    color: var(--ink);
+}
+
+/*gold editorial accent*/
+main > h1::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 200px;
+    height: 4px;
+    background-color: var(--gold);
 }
 
 /*PTSA carousel */
