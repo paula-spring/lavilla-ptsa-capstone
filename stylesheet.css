@@ -203,31 +203,38 @@ h2 {
 }
 /*carousel heading*/
 #carousel-left h2 {
-    color: var(--ink);
+    color: var(--paper);
     font-family:Georgia, 'Times New Roman', Times, serif;
     font-size: clamp(1.8rem, 3vw, 2.6rem);
     font-weight: 500;
     letter-spacing: -0.02em;
     text-align: left;
     max-width: none;
-    border-bottom: 1px solid rgba(36, 35, 38, 0.25);
-    padding: 10px;
-    margin: 0 0 16px;
+    border-bottom: 1px solid var(--gold);
+    padding: 0 0 16px;
+    margin: 0 0 30px;
     
 }
 
+/*arts discipline titles */
+#carousel-left h3 {
+    color: var(--gold);
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.8rem;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+/*arts discipline descriptions*/
+#carousel-left p {
+    color: var(--paper);
+    font-size: 1 rem;
+    line-height: 1.8;
+}
 #carousel-right,
 #carousel-left {
     padding: 20px 25px;
 }
-
-
-
-
-
-
-
-
 
 /* Carousel layout */
 #carousel-right ul,
@@ -485,8 +492,8 @@ main > h1::after {
 /*arts carousel*/
 #carousel-left {
     grid-area: arts;
-    background-color: var(--white);
-    border-top: 6px solid var(--brand);
+    background-color: var(--ink);
+    border-top: 6px solid var(--gold);
     padding: clamp(26px, 4vw, 42px);
 }
 
@@ -560,17 +567,16 @@ main > h1::after {
 }
 /*PTSA heading*/
 #carousel-right h2 {
-    color: var(--gold);
+    color: var(--paper);
     font-family: Georgia, 'Times New Roman', Times, serif;
-    font-size: 1.8rem;
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
     font-weight: 500;
-    letter-spacing: 3px;
+    letter-spacing: -0.02em;
     text-align: left;
-    text-transform: uppercase;
     max-width: none;
     border-bottom: 1px solid var(--gold);
-    padding: 0 0 15px;
-    margin: 0 0 25px;
+    padding: 0 0 16px;
+    margin: 0 0 30px;
 }
 
 /*PTSA text */
