@@ -523,6 +523,24 @@ main > h1::after {
     border-top: 6px solid var(--brand);
 }
 
+/* PTSA featured photography */
+#carousel-right img {
+    max-width: 760px;
+    height: 340px;
+    object-fit: contain;
+}
+
+/* PTSA image frame */
+#carousel-right .join-image {
+    max-width: 760px;
+    height: 340px;
+    margin: 0 auto;
+}
+
+/* Images inside the featured image frame */
+#carousel-right .join-image img {
+    object-fit: cover;
+}
 /*PTSA heading*/
 #carousel-right h2 {
     color: var(--gold);
@@ -568,11 +586,22 @@ main {
     row-gap: 45px;
 }
 
-
-
-
-
-
+#carousel-right .carousel-controls button {
+    background: transparent;
+    color: var(--paper);
+    border: 1px solid var(--gold);
+    border-radius: 2px;
+    padding: 8px 16px;
+    font-size: 0.75rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+#carousel-right .carousel-controls button:hover {
+    background-color: var(--gold);
+    color: var(--ink);
+}
 
 
 
