@@ -559,6 +559,22 @@ main > h1::after {
 /*PTSA text */
 #carousel-right p {
     color: var(--paper);
+    max-width: 650px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+/*PTSA slide titles*/
+#carousel-right h3 {
+    color: var(--gold);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.7rem;
+    font-weight: 500;
+    text-align: center;
+    margin: 22px auto 8px;
+    line-height: 1.2;
 }
 
 /* Calendar editorial panel */
