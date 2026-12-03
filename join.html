@@ -10,102 +10,128 @@
           school events, fundraising, and volunteer opportunities at LaVilla School of the Arts.">
 </head>
 
-<body>
+<body>                                                                                               
+                                                                                                     
+    <section id="student-banner">                                                                    
+    STUDENT PRACTICE WEBSITE - NOT THE OFFICIAL LAVILLA PTSA WEBSITE                                 
+    </section>                                                                                       
+                                                                                                     
+    <!--logo, calendar, primary navigation-->                                                        
+    <header>                                                                                         
+                                                                                                     
+        <div id="logo">                                                                              
+            <h2>LaVilla School of the Arts PTSA</h2>                                                 
+        </div>                                                                                       
+                                                                                                     
+                                                                                                     
+    <!--navigation-->                                                                                
+                                                                                                     
+                                                                                                     
+                                                                                                     
+        <nav id="mainNav">                                                                           
+            <button id="navToggle" type="button" aria-label="navigation menu" aria-expanded="false"> 
+                <span></span> <span></span> <span></span> </button>                                  
+            <ul>                                                                                     
+                <li><a href="index.html">Home</a></li>                                               
+                <li><a href="join.html">Join PTSA</a></li>                                           
+                <li><a href="Fundraisers.html">Fundraisers</a></li>                                  
+                <li><a href="Volunteer.html">Volunteers</a></li>                                     
+                <li><a href="Programs.html">Programs</a></li>                                        
+                <li><a href="OtherWebSites.html">Other Websites</a></li>                             
+                <li><a href="YourPTSA.html">Your PTSA</a></li>                                       
+                                                                                                     
+                                                                                                     
+            </ul>                                                                                    
+        </nav>                                                                                       
+    </header>                                                                                       
+ <main class="join-page">
 
-<header>
+    <section class="join-intro">
+        <h1>Welcome to LaVilla PTSA</h1>
 
-    <nav>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="join.html">Join PTSA</a></li>
-            <li><a href="Fundraisers.html">Fundraisers</a></li>
-            <li><a href="Volunteer.html">Volunteers</a></li>
-            <li><a href="Programs.html">Programs</a></li>
-            <li><a href="event.html">Calendar</a></li>
-            <li><a href="OtherWebSites.html">Other Websites</a></li>
-            <li><a href="YourPTSA.html">Your PTSA</a></li>
-        </ul>
-    </nav>
-</header>
+        <p>Supporting the arts. Supporting our students.
+        Supporting our school community.
+        </p>
 
-<main>
+        <img src="images/join.webp" alt="Join the LaVilla PTSA">
+    </section>
 
-    <h1>Welcome to LaVilla PTSA</h1>
-   <img src="images/join.webp" alt="join the PTSA">
-   <form action="#" method="post">
+    <section class="join-form-section">
 
-  <h2>Become a Member and Get Involved</h2>
+        <form action="#" method="post" class="join-form">
 
-  <!-- Name -->
-  <label for="name">Parent/Guardian Name:</label>
-  <input type="text" id="name" name="name" required>
+            <h2>Become a Member and Get Involved</h2>
 
-  <!-- Email -->
-  <label for="email">Email:</label>
-  <input type="email" id="email" name="email" required>
+            <!-- Name -->
+            <label for="name">Parent/Guardian Name:</label>
+            <input type="text" id="name" name="name" required>
 
-  <!-- Phone -->
-  <label for="phone">Phone:</label>
-  <input type="tel" id="phone" name="phone" 
-        pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
-        title="Enter your phone number"
-        aria-describedby="phone-help"><!--id connect to "phone-help"for screen reader-->
+            <!-- Email -->
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <!-- Phone -->
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone" 
+                pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+                title="Enter your phone number"
+                aria-describedby="phone-help"><!--id connect to "phone-help"for screen reader-->
   
-    <small id="phone-help">
-        Enter your phone number in this format: 123-456-7890
-    </small>
+            <small id="phone-help">
+                Enter your phone number in this format: 123-456-7890
+            </small>
   
 
-  <!-- Student -->
-  <label for="student">Student's Name:</label>
-  <input type="text" id="student" name="student" required>
+            <!-- Student -->
+            <label for="student">Student's Name:</label>
+            <input type="text" id="student" name="student" required>
 
-  <!-- Grade -->
-  <label for="grade">Student's Grade:</label>
-  <select id="grade" name="grade" required>
-    <option value="">Select a grade</option>
-    <option value="6">6th Grade</option>
-    <option value="7">7th Grade</option>
-    <option value="8">8th Grade</option>
-  </select>
+            <!-- Grade -->
+            <label for="grade">Student's Grade:</label>
+            <select id="grade" name="grade" required>
+                <option value="">Select a grade</option>
+                <option value="6">6th Grade</option>
+                <option value="7">7th Grade</option>
+                <option value="8">8th Grade</option>
+            </select>
 
-  <!-- Volunteer -->
-<div class="volunteer-question">
+             <!-- Volunteer -->
+            <div class="volunteer-question">
 
-    <fieldset>
-        <legend>Would you like to volunteer?</legend>
+                <fieldset>
+                    <legend>Would you like to volunteer?</legend>
         
-        <label>
-            <input type="radio" name="volunteer" value="yes" required>
-            Yes
-        </label>
+                <label>
+                <input type="radio" name="volunteer" value="yes" required>
+                Yes
+                </label>
 
-        <label>
-            <input type="radio" name="volunteer" value="no">
-            No
-        </label>
-    </fieldset>
+                <label>
+                    <input type="radio" name="volunteer" value="no">
+                    No
+                </label>
+                </fieldset>
 
-</div>
-  <!-- Comments -->
-  <label for="comments">Comments or Questions:</label>
-  <textarea id="comments" 
+            </div>
+            <!-- Comments -->
+            <label for="comments">Comments or Questions:</label>
+            <textarea id="comments" 
             name="comments"
             aria-describedby="comments-help"></textarea>
-<p id="comments-help">Tell us if you have any questions about joining or volunteering.</p>
-  <!--above id for comment help screen reader. don't forget the <p> lol.-->
+            <p id="comments-help">Tell us if you have any questions about joining or volunteering.</p>
+            <!--above id for comment help screen reader. don't forget the <p> lol.-->
 
-<!-- Submit -->
-  <button type="submit">Join PTSA</button>
+            <!-- Submit -->
+            <button type="submit">Join PTSA</button>
 
-</form>
-  
+        </form>
+ </section> 
 
 </main>
 
 <footer>
     <p>LaVilla School of the Arts PTSA</p>
 </footer>
-
+<script src="script.js" defer></script>
 </body>
 </html>

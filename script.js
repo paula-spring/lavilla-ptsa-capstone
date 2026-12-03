@@ -12,10 +12,12 @@ const toggle = document.querySelector("#navToggle");
 const nav = document.querySelector("#mainNav");
 
 // Open or close the navigation when Menu is clicked
-toggle.addEventListener("click", () => {
-const isOpen = nav.classList.toggle("open");
-toggle.setAttribute("aria-expanded", String(isOpen));
+if (toggle && nav) {
+    toggle.addEventListener("click", () => {
+        const isOpen = nav.classList.toggle("open");
+        toggle.setAttribute("aria-expanded", String(isOpen));
 });
+}
 
 // Set up the carousels
 const carousels = document.querySelectorAll(
