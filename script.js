@@ -63,3 +63,43 @@ carousels.forEach(function (carousel) {
 };
 }
 )
+
+// Handle the Join PTSA practice form
+const joinForm = document.querySelector(".join-form");
+
+if (joinForm) {
+    joinForm.addEventListener("submit", async function (event) {
+        event.preventDefault();
+
+        const successMessage = document.querySelector("#form-success");
+        const errorMessage = document.querySelector("#form-error");
+
+        successMessage.textContent = "";
+        errorMessage.textContent = "";
+
+        const formData = new FormData(joinForm);
+
+        try {
+            const response = await fetch(joinForm.action, {
+                method: "POST",
+                body: formData,
+                headers: {
+                    Accept: "application/json"
+                }
+            });
+
+            if (response.ok) {
+                successMessage.textContent =
+                    "Your practice form was submitted successfully. No PTSA membership was created.";
+
+                joinForm.reset();
+            } else {
+                errorMessage.textContent =
+                    "There was a problem submitting the practice form. Please try again.";
+            }
+        } catch (error) {
+            errorMessage.textContent =
+                "Unable to submit the form. Please check your internet connection and try again.";
+        }
+    });
+}

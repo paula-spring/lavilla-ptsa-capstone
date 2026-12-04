@@ -134,14 +134,24 @@ nav a:hover {
     
 }
 
-
+/*keyboard focus indicators */
 nav a:focus-visible,
+a:focus-visible,
 input:focus-visible,
 select:focus-visible,
 textarea:focus-visible,
 button:focus-visible {
-    outline: 3px solid black;
-    outline-offset: 3px;
+    outline: 4px solid #d99a95;
+    outline-offset: 4px;
+    border-radius: 3px;
+}
+
+/*focus indicator for carousel images */
+#carousel-right a:focus-visible img,
+#carousel-left a:focus-visible img {
+    outline: 4px solid #d99a95;
+    outline-offset: 4px;
+    border-radius: 3px;
 }
 
 #calendar-link {
@@ -726,6 +736,136 @@ fieldset legend {
     text-align: center;
     margin-top:0;
     margin-bottom: 30px;
+}
+
+/*join ptsa form fields*/
+.join-form label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 6px;
+    color: var(--ink);
+    font-weight: 600;
+}
+
+.join-form input[type="text"],
+.join-form input[type="email"],
+.join-form input[type="tel"],
+.join-form select,
+.join-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #B8B5AD;
+    border-radius: 5px;
+    background-color: var(--white);
+    color: var(--ink);
+    font: inherit;
+}
+.join-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.join-form input:foucs,
+.join-form select:foucs,
+.join-form textarea:focus {
+    outline: 2px solid var(--brand);
+    outline-offset: 2px;
+}
+
+.join-form small,
+.join-form p {
+    color: var(--ink);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+/*join PTSA submit button */
+.join-form button[type="submit"] {
+display: block;
+width: 100%;
+max-width: 280px;
+margin: 30px auto 10px;
+padding: 14px 24px;
+background-color: var(--brand);
+color: var(--white);
+border: 2px solid var(--brand);
+border-radius: 6px;
+font-size: 1.1rem;
+font-weight: 700;
+letter-spacing: 0.04em;
+cursor: pointer;
+transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.join-form button[type="submit"]:hover {
+background-color: var(--ink);
+border-color: var(--ink);
+transform: translateY(-2px);
+}
+
+.join-form button[type="submit"]:focus-visible {
+outline: 3px solid var(--gold);
+outline-offset: 3px;
+}
+
+/*join PTSA form feedback message */
+#form-success,
+#form-error {
+    max-width: 750px;
+    margin: 15px 20px;
+    border-radius: 5px;
+    font-weight:600;
+    line-height: 1.5;
+    padding: 0;
+    border: none;
+}
+
+#form-success {
+    background-color: #E2F0E5;
+    color: #245A32;
+    border: none;
+}
+
+#form-error {
+    background-color: #FCE8E6;
+    color: #8B2525;
+    border: none;
+}
+
+#form-success:not(:empty),
+#form-error:not(:empty) {
+    padding: 15px 20px;
+}
+
+#form-success:not(:empty) {
+    border: 1px solid #d99a95;
+}
+
+#form-error:not(:empty) {
+    border: 1px solid #8BB995;
+}
+/*practice notice */
+.practice-notice {
+    background-color: var(--blue);
+    border-left: 5px solid var(--brand);
+    padding: 18px 22px;
+    margin-bottom: 30px;
+    border-radius: 5px;
+
+}
+
+.practice-notice h3 {
+    color: var(--brand);
+    font-size: 1.05rem;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.practice-notice p {
+    color: var(--ink);
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 0;
 }
 
 /*join PTSA mobile layout*/
